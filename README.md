@@ -1,6 +1,6 @@
 This map use these mods:
 
-Water Flow Indicator Arrows
-See-Through Smoothing Designations
-Multi-Hauling
-Squad & Burrow Icons
+1. Water Flow Indicator Arrows
+2. See-Through Smoothing Designations
+3. Multi-Hauling
+4. Squad & Burrow Icons
